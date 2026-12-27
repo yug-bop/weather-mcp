@@ -26,7 +26,7 @@ Many places share a name, so add a country if the wrong one is matched.
 Add this address as a custom connector in Claude, or in any app that supports remote MCP servers:
 
 ```
-https://YOUR-RENDER-ADDRESS.onrender.com/mcp
+https://weather-mcp-dg2r.onrender.com/mcp
 ```
 
 The server sleeps when nobody is using it. The first request after a break can take about a minute.

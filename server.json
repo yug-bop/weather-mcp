@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://YOUR-RENDER-ADDRESS.onrender.com/mcp"
+      "url": "https://weather-mcp-dg2r.onrender.com/mcp"
     }
   ]
 }
