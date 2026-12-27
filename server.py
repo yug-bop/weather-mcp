@@ -52,7 +52,7 @@ COUNTRY_ALIASES = {
 }
 
 # Log problems only. The more detailed level would record the cities people ask for.
-mcp = MCPServer("Get weather Forecast", version="1.0.0", log_level="WARNING")
+mcp = MCPServer("City Weather", version="1.0.0", log_level="WARNING")
 recent_calls: deque[float] = deque()
 
 
