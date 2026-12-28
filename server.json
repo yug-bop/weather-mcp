@@ -3,7 +3,7 @@
   "name": "io.github.yug-bop/weather-mcp",
   "title": "City Weather",
   "description": "Current weather for any city: temperature, feels-like, humidity, rain and wind. No API key.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": {
     "url": "https://github.com/yug-bop/weather-mcp",
     "source": "github"
