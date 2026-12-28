@@ -271,6 +271,20 @@ async def health(request: Request) -> Response:
     return JSONResponse({"status": "ok"})
 
 
+@mcp.custom_route("/mcp/.well-known/glama.json", methods=["GET"])
+async def glama_claim(request: Request) -> Response:
+    """Proves to the Glama directory who owns this server. Public by design.
+
+    Keep this in place: Glama needs it to stay published for the listing to stay verified.
+    """
+    return JSONResponse(
+        {
+            "$schema": "https://glama.ai/mcp/schemas/connector.json",
+            "claim": "glama_claim_4pHSQdFAgkBKbENex8WHNOLeE6LfXlMH",
+        }
+    )
+
+
 if __name__ == "__main__":
     if "--http" in sys.argv[1:]:
         # The hosting company chooses the port and passes it in as PORT.
